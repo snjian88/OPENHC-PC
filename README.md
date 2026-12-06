@@ -1,5 +1,7 @@
 ﻿# OPENHC-PC
 
+> [English README](README.en.md)
+
 > 在 Windows 电脑上模拟 HiCar 车机（车机端），把手机 HiCar 投到 PC 上，用鼠标、键盘直接操作手机应用。
 >
 > A Windows HiCar **car-head-unit simulator**: mirrors your phone's HiCar to your PC and lets you operate phone apps with a mouse and keyboard.
