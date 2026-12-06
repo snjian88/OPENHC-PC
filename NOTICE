@@ -1,0 +1,19 @@
+OPENHC-PC
+Copyright (C) 2026 yangjian
+
+This project is a derivative work of OpenHC
+(https://github.com/gcbond/openhc), originally authored by gcbond.
+The 0.3.2 protocol stack used by this project came from the community-maintained
+fork LinkeZhang/OpenHC (https://github.com/LinkeZhang/OpenHC), tag v-0.3.2-android6-v402.
+Original upstream copyrights remain with their respective authors.
+
+Modifications for the Windows host: Win32 Bluetooth RFCOMM/SDP implementation,
+Wi-Fi networking, H.264 video decoding and rendering, audio playback,
+Chinese text input, PowerShell/C# GUI, and automated self-tests.
+
+This derivative work is licensed under the GNU General Public License,
+version 3 only (GPL-3.0-only). See LICENSE for the full license text.
+See THIRD-PARTY.md for third-party components and their licenses.
+
+HiCar is a trademark of Huawei Technologies Co., Ltd. This project is not
+affiliated with or endorsed by Huawei.

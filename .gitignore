@@ -1,0 +1,36 @@
+# 运行时与本地私有数据（不要提交）
+data/
+logs/
+credentials/
+release/
+build-jvm/
+tools/ffmpeg/
+tools/lib/
+tools/bin/
+*.pcm
+*.wav
+*.h264
+*.bin
+*.log
+
+# 编译/生成物
+tools/qr/*.class
+tools/qr/*.jar
+obj/
+bin/Debug/
+bin/Release/
+
+# 编辑器/系统
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 本仓库不含：身份文件、配对信任库、运行日志
+credentials/openhc-identity.json
+data/trust-store.bin
+data/settings.json
+data/last-phone.json
