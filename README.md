@@ -109,6 +109,17 @@ powershell -ExecutionPolicy Bypass -File tools\Build-JavaBridge.ps1
 
 ---
 
+## 首次运行：准备依赖（重要）
+
+仓库**不包含** jar / ffmpeg / 身份文件。把本仓库放到已有依赖的 OpenHC 项目目录旁后，运行：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\Setup.ps1
+```
+
+脚本会自动检查 JDK 17、协议栈 jar、FFmpeg、zxing、身份文件和 Java 桥，并在能找到上级项目依赖时自动复制（也可按下面「准备依赖」手动准备）。
+之后双击 `OPENHC-PC.bat` 即可（启动器会先做依赖检查并给出提示）。
+
 ## 运行
 
 双击 `OPENHC-PC.bat`（或 `powershell -STA -File tools\WirelessSim.ps1`）：

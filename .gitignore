@@ -16,6 +16,7 @@ tools/bin/
 # 编译/生成物
 tools/qr/*.class
 tools/qr/*.jar
+tools/qr/*.png
 obj/
 bin/Debug/
 bin/Release/

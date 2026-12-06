@@ -15,7 +15,7 @@ $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 
 $Root = Split-Path -Parent $PSScriptRoot
-if (-not (Test-Path (Join-Path $Root 'credentials'))) { $Root = $PSScriptRoot }
+if (-not (Test-Path (Join-Path $Root 'tools\WirelessSim.ps1'))) { $Root = $PSScriptRoot }
 $IdentityDir = if ($env:OPENHC_IDENTITY_DIR) { $env:OPENHC_IDENTITY_DIR } else { Join-Path $Root 'credentials' }
 $IdentityPath = Join-Path $IdentityDir 'openhc-identity.json'
 $QrDir = Join-Path $Root 'tools\qr'
@@ -80,9 +80,9 @@ function Load-NativeType {
 }
 
 foreach ($mod in @('NativeBt.ps1', 'VideoInput.ps1', 'VideoView.ps1', 'SoftKeyboard.ps1', 'AudioPlay.ps1', 'Settings.ps1', 'Sdp.ps1', 'BleAdv.ps1')) {
-    $cand = @((Join-Path $Root ('tools\' + $mod)), (Join-Path $PSScriptRoot $mod)) | Where-Object { Test-Path $_ }
+    $cand = @(@((Join-Path $Root ('tools\' + $mod)), (Join-Path $PSScriptRoot $mod)) | Where-Object { Test-Path $_ })
     if ($cand.Count -gt 0) { . $cand[0] }
-    else { throw ('缺少模块: ' + $mod) }
+    else { throw ('缺少模块: ' + $mod + '（仓库不完整？）') }
 }
 
 # ---------------- 本机信息 ----------------
